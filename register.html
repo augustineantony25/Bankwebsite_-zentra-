@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zentra Bank</title>
+  <link rel="icon" href="./images/x-icon.png" type="images/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .custom-navbar {
+      background-color: hsl(204, 100%, 36%);
+    }
+
+    .login-section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-card {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .right-img {
+      background: url('https://source.unsplash.com/800x900/?banking') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+    }
+
+    @media (max-width: 768px) {
+      .right-img {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg custom-navbar sticky-top" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold fs-4" href="./index.html">🏦Zentra Bank</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Accounts</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="bank.html">Fund Transfer</a></li>
+              <li><a class="dropdown-item" href="bank.html">Loan Info</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Support</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-outline-light ms-lg-3">Login</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Header ends -->
+
+ 
+<!-- Main Login Area -->
+<div class="container-fluid">
+  <div class="row">
+    
+    <!-- Left: Register Form -->
+    <div class="col-md-6 d-flex align-items-center justify-content-center" style="min-height: 100vh;">
+      <div class="card shadow-lg p-4" style="width: 100%; max-width: 450px;">
+        <h3 class="text-center mb-4 fw-bold text-primary">Register New User</h3>
+
+        <div class="mb-3">
+          <label for="acc" class="form-label">Account Number</label>
+          <input type="text" id="acc" class="form-control" placeholder="Enter account number">
+        </div>
+
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" id="name" class="form-control" placeholder="Enter full name">
+        </div>
+
+        <div class="mb-3">
+          <label for="pwd" class="form-label">Password</label>
+          <input type="password" id="pwd" class="form-control" placeholder="Enter password">
+        </div>
+
+        <div class="mb-3">
+          <label for="repwd" class="form-label">Re-enter Password</label>
+          <input type="password" id="repwd" class="form-control" placeholder="Re-enter password">
+        </div>
+
+        <div class="mb-3">
+          <label for="pin" class="form-label">PIN</label>
+          <input type="password" id="pin" class="form-control" maxlength="4" placeholder="4-digit PIN">
+        </div>
+
+        <div class="d-grid mb-3">
+          <button onclick="store()" class="btn btn-primary">Register</button>
+        </div>
+
+        <div class="text-center">
+          <p class="mb-1">Already have an account?</p>
+          <a href="login.html" class="btn btn-outline-secondary btn-sm">Login</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="col-md-6 right-img d-none d-md-block">
+      <img src="./images/register.jpg" alt="Login Image" class="img-fluid"
+        style="height: 100vh; width: auto; object-fit: cover;">
+    </div>
+
+  </div>
+</div>
+
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light pt-5 pb-4">
+    <div class="container text-md-left">
+      <div class="row text-md-left">
+        <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h5 class="text-uppercase fw-bold text-white">🏦Zentra Bank</h5>
+          <p>Reliable digital banking, trusted loan services, and seamless financial solutions for all your needs.</p>
+        </div>
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h6 class="text-uppercase fw-bold mb-4">Quick Links</h6>
+          <p><a href="#" class="text-light text-decoration-none">Home</a></p>
+          <p><a href="#" class="text-light text-decoration-none">Accounts</a></p>
+          <p><a href="#" class="text-light text-decoration-none">Services</a></p>
+          <p><a href="#" class="text-light text-decoration-none">Contact</a></p>
+        </div>
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+          <h6 class="text-uppercase fw-bold mb-4">Services</h6>
+          <p><a href="bank.html" class="text-light text-decoration-none">Fund Transfer</a></p>
+          <p><a href="bank.html" class="text-light text-decoration-none">Loans</a></p>
+          <p><a href="bank.html" class="text-light text-decoration-none">Net Banking</a></p>
+          <p><a href="#" class="text-light text-decoration-none">Support</a></p>
+        </div>
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p>Ernakulam, Kerala, India</p>
+          <p>support@zentra.com</p>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-md-12 text-center">
+          <p class="mb-0">&copy; 2025 Zentra Bank. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+  function store() {
+    let accNum = document.getElementById("acc").value.trim();
+    let userName = document.getElementById("name").value.trim();
+    let password = document.getElementById("pwd").value;
+    let confirmPassword = document.getElementById("repwd").value;
+    let pin = document.getElementById("pin").value.trim();
+
+    if (!accNum || !userName || !password || !confirmPassword || !pin) {
+      alert("❌ Please fill all the fields.");
+      return;
+    }
+
+    if (password !== confirmPassword) {
+      alert("❌ Passwords do not match.");
+      return;
+    }
+
+    let users = JSON.parse(localStorage.getItem("users")) || {};
+
+    if (users[accNum]) {
+      alert("⚠️ Account number already exists.");
+      return;
+    }
+
+    users[accNum] = {
+      name: userName,
+      password: password,
+      pin: pin
+    };
+
+    localStorage.setItem("users", JSON.stringify(users));
+    alert("✅ User registered successfully!");
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+
+</html>
